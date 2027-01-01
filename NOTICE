@@ -1,0 +1,3 @@
+Third-party components bundled under vendor/ (including but not limited to
+scrcpy and Android platform-tools) remain subject to their respective upstream
+licenses. See the upstream projects for license terms.

@@ -90,7 +90,7 @@ def load_config():
     raw_cfg = {}
     if os.path.exists(CONFIG_PATH):
         try:
-            with open(CONFIG_PATH, "r", encoding="utf-8") as f:
+            with open(CONFIG_PATH, encoding="utf-8") as f:
                 raw_cfg = json.load(f)
         except (json.JSONDecodeError, OSError):
             raw_cfg = {}
