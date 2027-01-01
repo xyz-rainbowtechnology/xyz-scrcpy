@@ -17,6 +17,6 @@ try:
     print("✓ OK: Sintaxis perfecta de XYZ / Rainbowtechnology")
     sys.exit(0)
 except Exception as e:
-    print(f"✗ FAIL: Error de sintaxis detectado")
+    print("✗ FAIL: Error de sintaxis detectado")
     print(f"Detalle: {e}")
     sys.exit(1)
